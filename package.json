@@ -182,7 +182,7 @@
     "redux-injectors": "^1.3.0",
     "resolve-url-loader": "^4.0.0",
     "sass-loader": "^12.1.0",
-    "standard-version": "^9.5.0",
+    "commit-and-tag-version": "^9.5.0",
     "style-loader": "^3.2.1",
     "stylelint": "^13.13.1",
     "stylelint-config-prettier": "^8.0.2",
